@@ -3,7 +3,7 @@ message: "If you use this Lean 4 formalization suite, please cite it using the m
 title: "Effective 2-Variable Padé–Baker Lower Bounds and Non-Coprime / Asymmetric-Valuation Bennett–Pillai Infinite Families in Lean 4"
 version: 1.0.0
 date-released: 2026-12-03
-# doi: 10.5281/zenodo.XXXXXXX  # Replace with the minted Zenodo DOI after the first GitHub Release
+doi: "10.5281/zenodo.24786370"
 license: Apache-2.0
 repository-code: "https://github.com/sntntHb/effective-pade-baker-lean4"
 url: "https://github.com/sntntHb/effective-pade-baker-lean4"
