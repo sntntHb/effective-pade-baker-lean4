@@ -3,10 +3,8 @@
 [![Verify Lean 4 Proofs & Audit](https://github.com/sntntHb/effective-pade-baker-lean4/actions/workflows/lean_action_ci.yml/badge.svg)](https://github.com/sntntHb/effective-pade-baker-lean4/actions/workflows/lean_action_ci.yml)
 ![Lean 4](https://img.shields.io/badge/Lean-v4.33.1-blue)
 ![License](https://img.shields.io/badge/License-Apache--2.0-green)
-![DOI](https://img.shields.io/badge/DOI-pending_(Zenodo)-lightgrey)
-<!-- After minting on Zenodo, replace the badge above with:
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
--->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24786370.svg)](https://doi.org/10.5281/zenodo.24786370)
+[![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24786369.svg)](https://doi.org/10.5281/zenodo.24786369)
 
 Unconditional, purely algebraic/real-analytic (`0 sorry`, `0 warnings`, zero complex analysis, zero `MeasureTheory`, zero `native_decide`, standard Lean axioms `[propext, Classical.choice, Quot.sound]` only) Lean 4 formalization suite totaling **10,986 lines** across 9 modules (**1,391 declarations**):
 
