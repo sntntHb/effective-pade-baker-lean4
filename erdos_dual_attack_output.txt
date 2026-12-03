@@ -1,0 +1,9 @@
+==============================================================================
+TRACK A: ERDOS DUAL-ATTACK PROBE (686, 388, 939 r=4, 366)
+==============================================================================
+[Erdos686 N in {4, 25}] checked_limits={2: 5000, 3: 5000, 4: 5000, 5: 3000, 6: 2500, 7: 2000, 8: 1500}
+  witnesses_N4_25 = []
+[Erdos939 r=4] limit=1e+13, four_full_count=11654, witnesses=[]
+[Erdos366] sqf_k=91, cf_steps=2314, max_n_tested<=10^30, witnesses=[]
+[Runge Reductions] {'runge_p8_identity_verified': True, 'erdos686_N4_k8_w1_bound': 59, 'erdos686_N25_k8_w1_bound': 157, 'erdos388_k8_k4_w1_bound': 30}
+  Pade barrier note: for general non-square N, |U1^k - N U2^k| = O(U2^(k-2)) needs mu_eff < 2, whereas fixed-degree (n,n)-Pade requires a near-power anchor N ~ a^k/b^k; conversely, for square N = s^2 and k in {2, 4, 8} (and Erdos388 (8,4)), Runge's polynomial square method closes ALL m, n unconditionally.

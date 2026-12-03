@@ -1,0 +1,9 @@
+==============================================================================
+TRACK B: NON-COPRIME PILLAI OPEN FAMILIES & ARXIV:1801.04770 AUDIT
+==============================================================================
+Literature summary:
+  - Coprime Pillai / ternary: Bennett (Canad. J. Math. 53, 2001), Scott-Styer (Publ. Math. Debrecen 88, 2016) rely on Matveev/Baker.
+  - Non-coprime Pillai gcd(a, b) > 1: general uniqueness remains OPEN beyond exceptional lists and bounded parameter sweeps.
+[arXiv:1801.04770 Siar-Keskin] {'extra2_typo_present': True, 'n2_pell_lucas_identity_ok': [(5, True), (7, True), (9, True), (11, True)], 'higher_n_hits_n3_12': [], 'tier_classification': 'Tier 4 as general family over varying k (base 2*P_k diverges with k)'}
+[Open Non-Coprime Family B1 (unbounded c >= 1)] {'family_B1': 'a = 3^v*(m+1), b = 3^v*m, v >= 1, m >= 4, m % 3 == 1, unbounded c >= 1', 'gcd_a_b': '3^v >= 3', 'finite_48_triples_surviving': [], 'sharpness_m1_v1_6_3_1215': (True, True)}
+[Open Non-Coprime Family B2 (arbitrary gcd = s^k)] {'family_B2': 'a = s^k*(t^k+1), b = s^k*t^k, k>=3, t>=7, s>=2, 1 <= c <= s^(2k)*(t^(2k)+t^k)', 'samples': [{'k': 3, 't': 7, 's': 2, 'gcd': 8, 'a': 2752, 'b': 2744, 'c_sol1': 8, 'c_sol2': 43968}, {'k': 3, 't': 7, 's': 6, 'gcd': 216, 'a': 74304, 'b': 74088, 'c_sol1': 216, 'c_sol2': 32052672}, {'k': 4, 't': 7, 's': 10, 'gcd': 10000, 'a': 24020000, 'b': 24010000, 'c_sol1': 10000, 'c_sol2': 480300000000}]}

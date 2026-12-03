@@ -1,0 +1,50 @@
+==============================================================================
+PHASE 1 TARGET SCOUT REPORT (2-VARIABLE EFFECTIVE PADE-BAKER)
+==============================================================================
+FormalConjectures open (unsolved): 1666 (NT: 1143)
+extra2 rows scanned: 22648 | extra3 MO rows scanned: 35608
+Sample Tier-4 immediate rejections detected: 185
+
+--- CANDIDATE TABLE (8 AUDITED TARGETS) ---
+[1] Tier 2 (LOCKED-ON PHASE 3 TARGET) | Win=85% | oeis-a236211 (Bennett's Pillai Conjecture — Infinite Family)
+    Source : OEIS A236211 / Bennett (Canad. J. Math. 2001, Conj. 1.2)
+    Pattern: Pattern A (Complete Proof)
+    Spec   : PASS: Positive exponents x >= 1, y >= 1 and c >= 1 exclude trivial x=0/y=0; stated in N as (t^k+1)^x = (t^k)^y + c and in Z with exact subtraction (no Nat.sub bug). Covers infinitely many pairs (a, b) beyond Miyazaki–Pink (<= 3600) and c beyond Bennett (<= 100).
+    Probe  : {'k3_t7_small_solutions_x_le_200': [(1, 1, 1), (687, 2, 2)], 'k4_t7_small_solutions_x_le_200': [(1, 1, 1), (4803, 2, 2)], 'pade_margins': [{'k': 3, 't': 7, 'a': 344, 'b': 343, 'mu_eff': 2.87478, 'k_minus_mu': 0.12522, 'log10_lower_bound': 31.48, 'log10_cmax': 5.07, 'margin_orders_of_mag': 26.4, 'closes': True}, {'k': 4, 't': 7, 'a': 2402, 'b': 2401, 'mu_eff': 2.86686, 'k_minus_mu': 1.13314, 'log10_lower_bound': 2293.15, 'log10_cmax': 6.76, 'margin_orders_of_mag': 2286.38, 'closes': True}, {'k': 5, 't': 7, 'a': 16808, 'b': 16807, 'mu_eff': 2.81523, 'k_minus_mu': 2.18477, 'log10_lower_bound': 31024.25, 'log10_cmax': 8.45, 'margin_orders_of_mag': 31015.8, 'closes': True}, {'k': 6, 't': 7, 'a': 117650, 'b': 117649, 'mu_eff': 2.75616, 'k_minus_mu': 3.24384, 'log10_lower_bound': 322510.21, 'log10_cmax': 10.14, 'margin_orders_of_mag': 322500.07, 'closes': True}]}
+[2] Tier 2 | Win=80% | Bennett–Pink–Rábai Binomial Thue Inequality |(m+1)X^k - mY^k| <= c
+    Source : arXiv / Diophantine literature (c >= 4 open frontier)
+    Pattern: Pattern A (Complete Proof)
+    Spec   : PASS: Coprime positive X, Y >= 1 excludes (0, 0) and scalar multiples when gcd=1.
+    Probe  : {'k3_t7_margin': {'k': 3, 't': 7, 'a': 344, 'b': 343, 'mu_eff': 2.87478, 'k_minus_mu': 0.12522, 'log10_lower_bound': 31.48, 'log10_cmax': 5.07, 'margin_orders_of_mag': 26.4, 'closes': True}}
+[3] Tier 2 | Win=70% | arxiv-1801.04770 (Şiar–Keskin Pell–Exponential Conjecture)
+    Source : arXiv:1801.04770 (extra2.json)
+    Pattern: Pattern A / Pattern B hybrid
+    Spec   : WARN (Upstream abstract typo): extra2.json abstract writes (2^2 - 2) instead of (2^n - 2); must verify PDF formula before formalizing.
+    Probe  : {'status': 'recorded for follow-up'}
+[4] Tier 3 (Ambitious Erdős) | Win=30% | Erdos686.erdos_686.variants.twenty_five / variants.four
+    Source : FormalConjectures/ErdosProblems/686.lean
+    Pattern: Pattern B (Witness search) / Pattern A (k-fixed)
+    Spec   : PASS: Rational division in Q with strictly positive denominator >= k!.
+    Probe  : {'solutions_N4_25_n_le_5000_k_le_6': []}
+[5] Tier 3 (Ambitious Erdős) | Win=25% | Erdos366.erdos_366
+    Source : FormalConjectures/ErdosProblems/366.lean
+    Pattern: Pattern B (Smooth Pell/Mordell witness)
+    Spec   : PASS: n > 0 excludes n = 0.
+    Probe  : {'status': 'requires S-smooth search beyond 10^18'}
+[6] Tier 3 (Ambitious Erdős) | Win=20% | Erdos939.erdos_939 (r = 4 case)
+    Source : FormalConjectures/ErdosProblems/939.lean
+    Pattern: Pattern B (4-full ABC triple) / Pattern A (k-th free Thue split)
+    Spec   : PASS: 0 < s and r >= 4 exclude trivial 0 and subtraction underflow.
+    Probe  : {'status': 'high-quality ABC (q > 4/3) target'}
+[7] Tier 3 (Ambitious Erdős) | Win=20% | Erdos388.erdos_388
+    Source : FormalConjectures/ErdosProblems/388.lean
+    Pattern: Pattern A (k1, k2 fixed Padé–Thue)
+    Spec   : PASS: m1 + k1 <= m2 enforces disjointness.
+    Probe  : {'status': 'open for general (k1, k2)'}
+[8] Tier 1 (Benchmark) | Win=99% | Baker (1964) Effective Irrationality of 2^(1/3)
+    Source : Classic effective Diophantine benchmark (unformalized in Mathlib)
+    Pattern: Pattern A (Included as corollary in EffectivePadeBaker2Var.lean)
+    Spec   : PASS: Universal bound for all p in Z, q >= 1.
+    Probe  : {'anchor': '2*4^3 - 5^3 = 3'}
+
+LOCKED PHASE 3 TARGET: oeis-a236211 (Bennett's Pillai Conjecture — Infinite Family (t^k+1)^x - (t^k)^y = c, k>=3, t>=7, 1<=c<=t^(2k)+t^k)

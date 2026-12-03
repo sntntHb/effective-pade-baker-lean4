@@ -1,0 +1,33 @@
+==============================================================================
+WORKSTREAM 3: FULL-SOLVE ERDOS SCOUT & BOUNDED PROBE REPORT
+==============================================================================
+Files scanned: 1024 | Open decls: 850
+Non-asymptotic open decls: 347 | Main erdos_XXX: 158
+
+--- TOP 10 OPEN MAIN CANDIDATES (erdos_XXX) ---
+[1] Erdos64.erdos_64 (64.lean, 43L, score=100, kind=exists)
+    @[category research open, question, AMS 5] theorem erdos_64 :     ∀ (V : Type*) (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj],         G.minDegree ≥ 3 → ∃ (k : ℕ) (v : V) (c : G.Walk v v),             k ≥ 2 ∧ c.IsCycle ∧ c.length = 2^k
+[2] Erdos583.erdos_583 (583.lean, 73L, score=100, kind=exists)
+    @[category research open, AMS 5] theorem erdos_583 {V : Type*} [Fintype V] (G : SimpleGraph V) (hG : G.Connected) :     ∃ D : Finset G.Subgraph,       (∀ H ∈ D, IsPathSubgraph H) ∧       IsDecomposition G D ∧       D.card ≤ ⌈(Fintype.card V : ℚ) / 2⌉₊
+[3] Erdos617.erdos_617 (617.lean, 83L, score=100, kind=exists)
+    @[category research open, AMS 5] theorem erdos_617 (r : ℕ) (hr : r ≥ 3) {V : Type} [Fintype V] [DecidableEq V]     (hV : Fintype.card V = r^2 + 1) (coloring : Sym2 V → Fin r) :     ∃ (S : Finset V) (k : Fin r),       S.card = r + 1 ∧       ∀ u ∈ S, ∀ v ∈ S, u ≠ v → coloring s(u, 
+[4] Erdos203.erdos_203 (203.lean, 40L, score=90, kind=exists)
+    @[category research open, question, AMS 5] theorem erdos_203 : ∃ m, m.Coprime 6 ∧ ∀ k l, ¬ (2^k * 3^l * m + 1).Prime
+[5] Erdos7.erdos_7 (7.lean, 41L, score=90, kind=exists)
+    @[category research open, question, AMS 11] theorem erdos_7 :     ∃ (C : StrictCoveringSystem ℤ), ∀ i,       ¬ C.moduli i ≤ Ideal.span {2} ∧ C.moduli i ≠ ⊤
+[6] Erdos1068.erdos_1068 (1068.lean, 42L, score=90, kind=exists)
+    @[category research open, question, AMS 5] theorem erdos_1068 :     ∀ (V : Type) (G : SimpleGraph V), G.chromaticCardinal = ℵ_  1 →       ∃ s : Set V, s.Countable ∧ InfinitelyConnected (G.induce s)
+[7] Erdos850.erdos_850 (850.lean, 42L, score=90, kind=exists)
+    @[category research open, question, AMS 11] theorem erdos_850 :     ∃ x y : ℕ, x ≠ y ∧ x.primeFactors = y.primeFactors       ∧ (x + 1).primeFactors = (y + 1).primeFactors       ∧ (x + 2).primeFactors = (y + 2).primeFactors
+[8] Erdos273.erdos_273 (273.lean, 46L, score=90, kind=exists)
+    @[category research open, question, AMS 5 11] theorem erdos_273 : ∃ c : StrictCoveringSystem ℤ, ∀ i, ∃ (p : ℕ), p.Prime ∧ 5 ≤ p ∧     c.moduli i = Ideal.span {↑(p - 1)}
+[9] Erdos108.erdos_108 (108.lean, 49L, score=90, kind=exists)
+    @[category research open, question, AMS 5] theorem erdos_108 :     ∀ r ≥ 4, ∀ k ≥ (2 : ℕ), ∃ (f : ℕ),     ∀ (V : Type u) (G : SimpleGraph V) (_ : Nonempty V)       (hchro : f ≤ SimpleGraph.chromaticNumber G),     ∃ (H : G.Subgraph), (SimpleGraph.girth H.coe ≥ r) ∧     (SimpleGrap
+[10] Erdos1176.erdos_1176 (1176.lean, 49L, score=90, kind=exists)
+    @[category research open, question, AMS 3 5] theorem erdos_1176 :     ∀ {V : Type*} (G : SimpleGraph V), G.chromaticCardinal = aleph 1 →       ∃ (EColor : Type) (_ : mk EColor = aleph 1) (c_edge : G.edgeSet → EColor),         ∀ (VColor : Type) (_ : mk VColor ≤ aleph 0) (c_vert : 
+
+--- PROBES ---
+  273: {'problem': 'Erdos273.erdos_273', 'covering_capacity': [{'L': 27720, 'valid_moduli_count': 34, 'reciprocal_sum': 0.9626}, {'L': 360360, 'valid_moduli_count': 64, 'reciprocal_sum': 1.0237}, {'L': 720720, 'valid_moduli_count': 79, 'reciprocal_sum': 1.1057}], 'witness_found': None}
+  617: {'problem': 'Erdos617.erdos_617', 'r_min_open': 5, 'vertices': 26, 'cayley_trials': 60, 'sampled_K6_per_trial': 2000, 'best_missing_color_K6_in_sample': 221, 'counterexample_found': False}
+  931: {'problem': 'Erdos931.erdos_931.variants.exists_prime', 'search_bound_N': 300000, 'k2_in': [3, 4], 'prime_gap_counterexamples': []}
+Elapsed_seconds = 24.58

@@ -1,0 +1,28 @@
+==============================================================================
+TASK A: COMPLETE ZERO-FLOAT CLASSIFICATION OF [2, 300]^2 NON-COPRIME PAIRS
+==============================================================================
+noncoprime_total = 35205
+m1_or_m2_unique = 19535
+cone_total = 15670
+universal_strict_slope_lock = 15670 / 15670
+cofactor_a_prime_exists = 15670 / 15670
+max_rigorous_D_bound = 17
+cone_unique_all_c = 15664
+cone_exact_2sol_all_c = 6
+cone_unclassified = 0
+exact_2sol_pairs:
+  (6, 2) [D_bound=5]: [(1, 1, 1, 2, 5, 4)]
+  (6, 3) [D_bound=9]: [(4, 4, 4, 5, 8, 1215)]
+  (6, 9) [D_bound=5]: [(2, 4, 2, 5, 4, 1215)]
+  (6, 81) [D_bound=3]: [(1, 4, 1, 5, 2, 1215)]
+  (15, 6) [D_bound=4]: [(1, 1, 1, 2, 3, 9)]
+  (280, 5) [D_bound=3]: [(1, 1, 1, 2, 7, 275)]
+  note: (6, 3) and (6, 9) share c=1215 with Bennett's exception (6, 81); cone_interior_pillai_attack.py masked them via early-return on r/cofactor checks whereas exact integer arithmetic finds all 6 pairs.
+prior_146_survivors_breakdown (sum=146):
+  2adic_shared_cofactor_a_bound_no_r: 48
+  2adic_shared_with_r_cofactor_a_bound: 26
+  exact_2sol_complete: 6
+  odd_shared_cofactor_a_bound_no_r: 40
+  odd_shared_with_r_cofactor_a_bound: 18
+  universal_slope_lock_plus_cofactor_a_bound: 8
+Elapsed_seconds = 14.28

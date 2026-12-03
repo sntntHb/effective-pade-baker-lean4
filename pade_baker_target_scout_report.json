@@ -1,0 +1,262 @@
+{
+  "catalog_stats": {
+    "formal_conjectures_open_unsolved": 1666,
+    "formal_conjectures_nt_open": 1143,
+    "extra2_total_rows": 22648,
+    "extra3_mo_total_rows": 35608,
+    "sample_tier4_rejections_count": 185,
+    "sample_tier4_rejections": [
+      {
+        "id": "Erdos1191.erdos_1191.parts.i",
+        "reason": "Tier 4 (Analytic sieve / L-function / prime-generation)"
+      },
+      {
+        "id": "Erdos1191.erdos_1191.parts.ii",
+        "reason": "Tier 4 (Analytic sieve / L-function / prime-generation)"
+      },
+      {
+        "id": "Erdos28.erdos_28",
+        "reason": "Tier 4 (Analytic sieve / L-function / prime-generation)"
+      },
+      {
+        "id": "Erdos41.erdos_41",
+        "reason": "Tier 4 (Analytic sieve / L-function / prime-generation)"
+      },
+      {
+        "id": "Erdos66.erdos_66",
+        "reason": "Tier 4 (Analytic sieve / L-function / prime-generation)"
+      },
+      {
+        "id": "Erdos138.erdos_138.variants.quotient",
+        "reason": "Tier 4 (Analytic sieve / L-function / prime-generation)"
+      },
+      {
+        "id": "Erdos40.erdos_40.variants.weaker",
+        "reason": "Tier 4 (Analytic sieve / L-function / prime-generation)"
+      },
+      {
+        "id": "Erdos951.erdos_951",
+        "reason": "Tier 4 (Analytic sieve / L-function / prime-generation)"
+      },
+      {
+        "id": "Erdos1062.erdos_1062.parts.ii",
+        "reason": "Tier 4 (Analytic sieve / L-function / prime-generation)"
+      },
+      {
+        "id": "Erdos1201.erdos_1201",
+        "reason": "Tier 4 (Analytic sieve / L-function / prime-generation)"
+      },
+      {
+        "id": "Erdos126.erdos_126.variants.isLittleO",
+        "reason": "Tier 4 (Analytic sieve / L-function / prime-generation)"
+      },
+      {
+        "id": "Erdos400.erdos_400.parts.ii",
+        "reason": "Tier 4 (Analytic sieve / L-function / prime-generation)"
+      },
+      {
+        "id": "Erdos935.erdos_935.parts.iii",
+        "reason": "Tier 4 (Analytic sieve / L-function / prime-generation)"
+      },
+      {
+        "id": "Erdos979.erdos_979",
+        "reason": "Tier 4 (Analytic sieve / L-function / prime-generation)"
+      },
+      {
+        "id": "BatemanHornConjecture.bateman_horn_conjecture",
+        "reason": "Tier 4 (Analytic sieve / L-function / prime-generation)"
+      }
+    ]
+  },
+  "locked_phase3_target": "oeis-a236211 (Bennett's Pillai Conjecture — Infinite Family (t^k+1)^x - (t^k)^y = c, k>=3, t>=7, 1<=c<=t^(2k)+t^k)",
+  "candidates": [
+    {
+      "rank": 1,
+      "tier": "Tier 2 (LOCKED-ON PHASE 3 TARGET)",
+      "win_prob": "85%",
+      "id": "oeis-a236211 (Bennett's Pillai Conjecture — Infinite Family)",
+      "source": "OEIS A236211 / Bennett (Canad. J. Math. 2001, Conj. 1.2)",
+      "pattern": "Pattern A (Complete Proof)",
+      "statement_summary": "For ALL k >= 3, t >= 7, 1 <= c <= t^(2k) + t^k, the equation (t^k + 1)^x - (t^k)^y = c has solutions ONLY at (c,x,y) = (1,1,1) and (2*t^k + 1, 2, 2); hence at most one positive solution (x, y) per c.",
+      "spec_audit": "PASS: Positive exponents x >= 1, y >= 1 and c >= 1 exclude trivial x=0/y=0; stated in N as (t^k+1)^x = (t^k)^y + c and in Z with exact subtraction (no Nat.sub bug). Covers infinitely many pairs (a, b) beyond Miyazaki–Pink (<= 3600) and c beyond Bennett (<= 100).",
+      "probe": {
+        "k3_t7_small_solutions_x_le_200": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            687,
+            2,
+            2
+          ]
+        ],
+        "k4_t7_small_solutions_x_le_200": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            4803,
+            2,
+            2
+          ]
+        ],
+        "pade_margins": [
+          {
+            "k": 3,
+            "t": 7,
+            "a": 344,
+            "b": 343,
+            "mu_eff": 2.87478,
+            "k_minus_mu": 0.12522,
+            "log10_lower_bound": 31.48,
+            "log10_cmax": 5.07,
+            "margin_orders_of_mag": 26.4,
+            "closes": true
+          },
+          {
+            "k": 4,
+            "t": 7,
+            "a": 2402,
+            "b": 2401,
+            "mu_eff": 2.86686,
+            "k_minus_mu": 1.13314,
+            "log10_lower_bound": 2293.15,
+            "log10_cmax": 6.76,
+            "margin_orders_of_mag": 2286.38,
+            "closes": true
+          },
+          {
+            "k": 5,
+            "t": 7,
+            "a": 16808,
+            "b": 16807,
+            "mu_eff": 2.81523,
+            "k_minus_mu": 2.18477,
+            "log10_lower_bound": 31024.25,
+            "log10_cmax": 8.45,
+            "margin_orders_of_mag": 31015.8,
+            "closes": true
+          },
+          {
+            "k": 6,
+            "t": 7,
+            "a": 117650,
+            "b": 117649,
+            "mu_eff": 2.75616,
+            "k_minus_mu": 3.24384,
+            "log10_lower_bound": 322510.21,
+            "log10_cmax": 10.14,
+            "margin_orders_of_mag": 322500.07,
+            "closes": true
+          }
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "tier": "Tier 2",
+      "win_prob": "80%",
+      "id": "Bennett–Pink–Rábai Binomial Thue Inequality |(m+1)X^k - mY^k| <= c",
+      "source": "arXiv / Diophantine literature (c >= 4 open frontier)",
+      "pattern": "Pattern A (Complete Proof)",
+      "statement_summary": "For k >= 3 and m >= m_0(k), |(m+1) X^k - m Y^k| <= m has only the trivial solution X = Y = 1 in coprime positive integers.",
+      "spec_audit": "PASS: Coprime positive X, Y >= 1 excludes (0, 0) and scalar multiples when gcd=1.",
+      "probe": {
+        "k3_t7_margin": {
+          "k": 3,
+          "t": 7,
+          "a": 344,
+          "b": 343,
+          "mu_eff": 2.87478,
+          "k_minus_mu": 0.12522,
+          "log10_lower_bound": 31.48,
+          "log10_cmax": 5.07,
+          "margin_orders_of_mag": 26.4,
+          "closes": true
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "tier": "Tier 2",
+      "win_prob": "70%",
+      "id": "arxiv-1801.04770 (Şiar–Keskin Pell–Exponential Conjecture)",
+      "source": "arXiv:1801.04770 (extra2.json)",
+      "pattern": "Pattern A / Pattern B hybrid",
+      "statement_summary": "(2^n - 2)((2 P_k)^n - 2) = x^2 for odd k > 3 has only (n, x) = (2, Q_k).",
+      "spec_audit": "WARN (Upstream abstract typo): extra2.json abstract writes (2^2 - 2) instead of (2^n - 2); must verify PDF formula before formalizing.",
+      "probe": {
+        "status": "recorded for follow-up"
+      }
+    },
+    {
+      "rank": 4,
+      "tier": "Tier 3 (Ambitious Erdős)",
+      "win_prob": "30%",
+      "id": "Erdos686.erdos_686.variants.twenty_five / variants.four",
+      "source": "FormalConjectures/ErdosProblems/686.lean",
+      "pattern": "Pattern B (Witness search) / Pattern A (k-fixed)",
+      "statement_summary": "Does there exist k >= 2, n >= 0, m >= n + k with prod_{i=1}^k (m+i) / prod_{i=1}^k (n+i) = 25 (or 4)?",
+      "spec_audit": "PASS: Rational division in Q with strictly positive denominator >= k!.",
+      "probe": {
+        "solutions_N4_25_n_le_5000_k_le_6": []
+      }
+    },
+    {
+      "rank": 5,
+      "tier": "Tier 3 (Ambitious Erdős)",
+      "win_prob": "25%",
+      "id": "Erdos366.erdos_366",
+      "source": "FormalConjectures/ErdosProblems/366.lean",
+      "pattern": "Pattern B (Smooth Pell/Mordell witness)",
+      "statement_summary": "Exists n > 0 such that n is 2-full and n + 1 is 3-full (x^2 y^3 + 1 = z^3 w^4).",
+      "spec_audit": "PASS: n > 0 excludes n = 0.",
+      "probe": {
+        "status": "requires S-smooth search beyond 10^18"
+      }
+    },
+    {
+      "rank": 6,
+      "tier": "Tier 3 (Ambitious Erdős)",
+      "win_prob": "20%",
+      "id": "Erdos939.erdos_939 (r = 4 case)",
+      "source": "FormalConjectures/ErdosProblems/939.lean",
+      "pattern": "Pattern B (4-full ABC triple) / Pattern A (k-th free Thue split)",
+      "statement_summary": "Exists coprime 4-full positive integers a, b with a + b = c also 4-full.",
+      "spec_audit": "PASS: 0 < s and r >= 4 exclude trivial 0 and subtraction underflow.",
+      "probe": {
+        "status": "high-quality ABC (q > 4/3) target"
+      }
+    },
+    {
+      "rank": 7,
+      "tier": "Tier 3 (Ambitious Erdős)",
+      "win_prob": "20%",
+      "id": "Erdos388.erdos_388",
+      "source": "FormalConjectures/ErdosProblems/388.lean",
+      "pattern": "Pattern A (k1, k2 fixed Padé–Thue)",
+      "statement_summary": "Finiteness of disjoint consecutive products prod_{i=1}^{k1}(m1+i) = prod_{j=1}^{k2}(m2+j) for k1, k2 > 3.",
+      "spec_audit": "PASS: m1 + k1 <= m2 enforces disjointness.",
+      "probe": {
+        "status": "open for general (k1, k2)"
+      }
+    },
+    {
+      "rank": 8,
+      "tier": "Tier 1 (Benchmark)",
+      "win_prob": "99%",
+      "id": "Baker (1964) Effective Irrationality of 2^(1/3)",
+      "source": "Classic effective Diophantine benchmark (unformalized in Mathlib)",
+      "pattern": "Pattern A (Included as corollary in EffectivePadeBaker2Var.lean)",
+      "statement_summary": "Explicit mu_eff(2^(1/3)) < 3 via Padé anchor 2 * 4^3 - 5^3 = 3 with 3-adic cancellation.",
+      "spec_audit": "PASS: Universal bound for all p in Z, q >= 1.",
+      "probe": {
+        "anchor": "2*4^3 - 5^3 = 3"
+      }
+    }
+  ]
+}

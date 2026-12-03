@@ -1,0 +1,44 @@
+name = "effective-pade-baker-lean4"
+defaultTargets = [
+  "EffectivePadeBaker2Var",
+  "BennettPillaiInfiniteFamily",
+  "BennettPillaiNonCoprimeFamily",
+  "BennettPillaiAsymmetricGcd",
+  "BennettPillaiMultiPrimeGcd",
+  "BennettPillaiConeFactorLock",
+  "BennettPillaiConeComplete",
+  "ErdosConsecutiveProductsRunge",
+  "ErdosStructuralBarriers",
+]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "EffectivePadeBaker2Var"
+
+[[lean_lib]]
+name = "BennettPillaiInfiniteFamily"
+
+[[lean_lib]]
+name = "BennettPillaiNonCoprimeFamily"
+
+[[lean_lib]]
+name = "BennettPillaiAsymmetricGcd"
+
+[[lean_lib]]
+name = "BennettPillaiMultiPrimeGcd"
+
+[[lean_lib]]
+name = "BennettPillaiConeFactorLock"
+
+[[lean_lib]]
+name = "BennettPillaiConeComplete"
+
+[[lean_lib]]
+name = "ErdosConsecutiveProductsRunge"
+
+[[lean_lib]]
+name = "ErdosStructuralBarriers"

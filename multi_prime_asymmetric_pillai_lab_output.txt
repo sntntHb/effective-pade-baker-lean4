@@ -1,0 +1,17 @@
+==============================================================================
+WORKSTREAM 2: MULTI-PRIME & REVERSE-SLOPE NON-COPRIME PILLAI AUDIT
+==============================================================================
+Base range [2, 300]^2:
+  noncoprime_pairs = 35205
+  mechanism_1_both_signs (linearly independent 2-prime valuations) = 3462 (9.83%)
+  mechanism_2_pos_c (single-prime reverse slope a^wb <= b^ua) = 18771 (53.32%)
+  union_M1_or_M2_pos_c = 19535 (55.49%)
+  m1_collisions_15x15 = 0
+  m2_collisions_15x15 = 0
+Known non-coprime Bennett exceptions vs Reduction Cone (a, b, c, M1, M2, ray_and_vc_lock):
+  (6, 2, 4, False, False, True)
+  (15, 6, 9, False, False, True)
+  (280, 5, 275, False, False, True)
+  (6, 3, 1215, False, False, True)
+Sanity > 3600 M1 pair: a=3732, b=3798, gcd=6, v2=(2,1), v3=(1,2)
+Elapsed_seconds = 9.44

@@ -1,0 +1,22 @@
+==============================================================================
+TASK 2-1: ERDOS #686 (N in {4, 25}, k in {3, 5, 6, 7}) CRT & SMOOTH-RATIO SEARCH
+==============================================================================
+[Mode 1: Smooth-Ratio Linear System & Product-Tuple Solver (unbounded scale)]
+  N=4,k=3: {'smooth_rationals_count': 11, 'tight_band_count': 2, 'prod_tuples_found': 32, 'unique_pairs_checked': 28, 'linear_systems_checked': 1008, 'witnesses': []}
+  N=4,k=5: {'smooth_rationals_count': 77, 'tight_band_count': 12, 'prod_tuples_found': 370, 'unique_pairs_checked': 66, 'linear_systems_checked': 26400, 'witnesses': []}
+  N=4,k=6: {'smooth_rationals_count': 74, 'tight_band_count': 14, 'prod_tuples_found': 127, 'unique_pairs_checked': 91, 'linear_systems_checked': 81900, 'witnesses': []}
+  N=4,k=7: {'smooth_rationals_count': 396, 'tight_band_count': 78, 'prod_tuples_found': 187428, 'unique_pairs_checked': 2963, 'linear_systems_checked': 5226732, 'witnesses': []}
+  N=25,k=3: {'smooth_rationals_count': 80, 'tight_band_count': 6, 'prod_tuples_found': 1357, 'unique_pairs_checked': 1355, 'linear_systems_checked': 48780, 'witnesses': []}
+  N=25,k=5: {'smooth_rationals_count': 82, 'tight_band_count': 10, 'prod_tuples_found': 177, 'unique_pairs_checked': 45, 'linear_systems_checked': 18000, 'witnesses': []}
+  N=25,k=6: {'smooth_rationals_count': 71, 'tight_band_count': 9, 'prod_tuples_found': 45, 'unique_pairs_checked': 36, 'linear_systems_checked': 32400, 'witnesses': []}
+  N=25,k=7: {'smooth_rationals_count': 408, 'tight_band_count': 65, 'prod_tuples_found': 111658, 'unique_pairs_checked': 2073, 'linear_systems_checked': 3656772, 'witnesses': []}
+[Mode 2: Direct Exact-Product Sieve (m2 <= 100,000)]
+  N=4,k=3: {'max_m2': 100000, 'witnesses': []}
+  N=4,k=5: {'max_m2': 100000, 'witnesses': []}
+  N=4,k=6: {'max_m2': 100000, 'witnesses': []}
+  N=4,k=7: {'max_m2': 100000, 'witnesses': []}
+  N=25,k=3: {'max_m2': 100000, 'witnesses': []}
+  N=25,k=5: {'max_m2': 100000, 'witnesses': []}
+  N=25,k=6: {'max_m2': 100000, 'witnesses': []}
+  N=25,k=7: {'max_m2': 100000, 'witnesses': []}
+Elapsed_seconds = 31.94

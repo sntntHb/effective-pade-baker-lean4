@@ -1,0 +1,16 @@
+==============================================================================
+TASK 1: ASYMMETRIC VALUATION gcd(a, b) > 1 PILLAI INFINITE FAMILIES
+==============================================================================
+[Family A1: Odd-Prime Asymmetric, Unbounded c >= 1]
+  ineq_2_mul_9pow_gt_12_dx2_for_1_to_50 = True
+  lte_checks = [(3, 8, 2, True), (5, 12, 2, True), (11, 24, 2, True)]
+  sample: {'p': 3, 'w': 4, 'r': 2, 'm': 46, 'a': 13889637, 'b': 3726, 'gcd': 81, 'vp_a': 8, 'vp_b': 4, 'beyond_3600': True, 'small_box_collisions': 0}
+  sample: {'p': 3, 'w': 3, 'r': 2, 'm': 134, 'a': 13090653, 'b': 3618, 'gcd': 27, 'vp_a': 6, 'vp_b': 3, 'beyond_3600': True, 'small_box_collisions': 0}
+  sample: {'p': 5, 'w': 3, 'r': 3, 'm': 33, 'a': 70191406250, 'b': 4125, 'gcd': 125, 'vp_a': 9, 'vp_b': 3, 'beyond_3600': True, 'small_box_collisions': 0}
+  sample: {'p': 11, 'w': 2, 'r': 2, 'm': 37, 'a': 20058170, 'b': 4477, 'gcd': 121, 'vp_a': 4, 'vp_b': 2, 'beyond_3600': True, 'small_box_collisions': 0}
+[Family A2: Pade-Driven Arbitrary Composite s >= 2, Asymmetric Valuations]
+  pade_cutoff_40rk_lt_r7pow_ok = True
+  sample: {'k': 3, 't': 7, 's': 2, 'r': 2, 'a': 7529600, 'b': 2744, 'gcd': 8, 'prime_valuations_on_s': [(2, 7, 3)], 'x1_max_c': 7526856, 'c_2_2r': 963784704, 'c_hi': 1445670912, 'c_2_2rm1': 56674215113216, 'classified_count': 3}
+  sample: {'k': 3, 't': 7, 's': 6, 'r': 2, 'a': 5489078400, 'b': 74088, 'gcd': 216, 'prime_valuations_on_s': [(2, 7, 3), (3, 6, 3)], 'x1_max_c': 5489004312, 'c_2_2r': 512194706878464, 'c_hi': 768288795144192, 'c_2_2rm1': 30129575009962710528, 'classified_count': 3}
+  sample: {'k': 3, 't': 7, 's': 2, 'r': 3, 'a': 20661047296, 'b': 2744, 'gcd': 8, 'prime_valuations_on_s': [(2, 12, 3)], 'x1_max_c': 20661044552, 'c_2_2r': 21156912168960, 'c_hi': 31735367860224, 'c_2_2rm1': 426723307271991099392, 'classified_count': 4}
+  sample: {'k': 4, 't': 11, 's': 6, 'r': 2, 'a': 360040607949312, 'b': 18974736, 'gcd': 1296, 'prime_valuations_on_s': [(2, 9, 4), (3, 8, 4)], 'x1_max_c': 360040588974576, 'c_2_2r': 1209459928701673340928, 'c_hi': 1814189888820845150208, 'c_2_2rm1': 129629232540834734078534873088, 'classified_count': 3}

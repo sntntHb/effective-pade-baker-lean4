@@ -1,0 +1,13 @@
+==============================================================================
+TASK 2: CONE-INTERIOR NON-COPRIME PILLAI ATTACK ([2,300]^2)
+==============================================================================
+cone_total = 15670
+strict_slope_lock = 15662 (99.95%)
+analytic_theorem_A_zero_exceptions = 204 (1.30%)
+lte_plus_cofactor_order_killed = 15524 (99.07%)
+survivors_with_exact_2_solutions = 4 -> [(6, 2, 'exact_2sol(d=1,x1=1,y1=1,x2=2,y2=5,c=4)'), (6, 81, 'exact_2sol(d=1,x1=4,y1=1,x2=5,y2=2,c=1215)'), (15, 6, 'exact_2sol(d=1,x1=1,y1=1,x2=2,y2=3,c=9)'), (280, 5, 'exact_2sol(d=1,x1=1,y1=1,x2=2,y2=7,c=275)')]
+survivors_with_no_exact_2_sol_in_d200 = 142
+fixed_base_stats = {6: {'cone': 32, 'killed_lte': 25, 'exact_2sol': 2}, 10: {'cone': 46, 'killed_lte': 43, 'exact_2sol': 0}, 12: {'cone': 25, 'killed_lte': 22, 'exact_2sol': 0}, 14: {'cone': 59, 'killed_lte': 56, 'exact_2sol': 0}, 15: {'cone': 34, 'killed_lte': 33, 'exact_2sol': 1}}
+theorem_A_small_example = {'a': 33, 'b': 225, 'p': 3, 'u': 1, 'w': 2, 'up': 1, 'wp': 2, 'kp': 1, 'Cp': 1, 'r': 5, 'er': 2, 'kr': 4, 'Cr': 1}
+theorem_A_beyond_3600 = {'a': 3651, 'b': 3630, 'p': 3, 'u': 1, 'w': 1, 'up': 1, 'wp': 1, 'kp': 2, 'Cp': 1, 'r': 11, 'er': 2, 'kr': 2, 'Cr': 1}
+Elapsed_seconds = 13.97

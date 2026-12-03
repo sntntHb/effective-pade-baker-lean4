@@ -1,0 +1,8 @@
+==============================================================================
+TASK 3 DEEP SOLVER: ERDOS 617 (K_26 CIRCULANT/Z13xZ2 SA) & ERDOS 273 (BITMASK COVERING)
+==============================================================================
+[Calibration r=3 (K_10)]: {'r': 3, 'vertices': 10, 'unique_distance_masks': 11, 'total_k_subsets': 210, 'circulant_best_bad_0_subsets': 10, 'circulant_best_bad_full_graph': 25, 'z13_two_layer': None, 'overall_best_bad_full_graph': 25, 'counterexample_found': False}
+[Erdos 617 r=5 (K_26)]: {'r': 5, 'vertices': 26, 'unique_distance_masks': 908, 'total_k_subsets': 230230, 'circulant_best_bad_0_subsets': 2832, 'circulant_best_bad_full_graph': 12272, 'z13_two_layer': {'unique_25bit_masks': 16264, 'full_bad': 12805}, 'overall_best_bad_full_graph': 12272, 'counterexample_found': False}
+[Erdos 273 L=360360]: {'L': 360360, 'moduli_count': 64, 'reciprocal_sum': 1.0237, 'min_uncovered': 57037, 'max_coverage_pct': 84.1722, 'covering_found': False}
+[Erdos 273 L=720720]: {'L': 720720, 'moduli_count': 79, 'reciprocal_sum': 1.1057, 'min_uncovered': 88028, 'max_coverage_pct': 87.7861, 'covering_found': False}
+Elapsed_seconds = 208.80

@@ -1,0 +1,324 @@
+{
+  "scan_summary": {
+    "total_files": 1024,
+    "total_open_decls": 850,
+    "non_asymptotic_open_decls": 347,
+    "non_asymptotic_open_main_decls": 158
+  },
+  "top_main_candidates": [
+    {
+      "id": "Erdos64.erdos_64",
+      "file": "64.lean",
+      "lines": 43,
+      "is_main": true,
+      "score": 100,
+      "kind": "exists",
+      "signature": "@[category research open, question, AMS 5] theorem erdos_64 :     ∀ (V : Type*) (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj],         G.minDegree ≥ 3 → ∃ (k : ℕ) (v : V) (c : G.Walk v v),             k ≥ 2 ∧ c.IsCycle ∧ c.length = 2^k"
+    },
+    {
+      "id": "Erdos583.erdos_583",
+      "file": "583.lean",
+      "lines": 73,
+      "is_main": true,
+      "score": 100,
+      "kind": "exists",
+      "signature": "@[category research open, AMS 5] theorem erdos_583 {V : Type*} [Fintype V] (G : SimpleGraph V) (hG : G.Connected) :     ∃ D : Finset G.Subgraph,       (∀ H ∈ D, IsPathSubgraph H) ∧       IsDecomposition G D ∧       D.card ≤ ⌈(Fintype.card V : ℚ) / 2⌉₊"
+    },
+    {
+      "id": "Erdos617.erdos_617",
+      "file": "617.lean",
+      "lines": 83,
+      "is_main": true,
+      "score": 100,
+      "kind": "exists",
+      "signature": "@[category research open, AMS 5] theorem erdos_617 (r : ℕ) (hr : r ≥ 3) {V : Type} [Fintype V] [DecidableEq V]     (hV : Fintype.card V = r^2 + 1) (coloring : Sym2 V → Fin r) :     ∃ (S : Finset V) (k : Fin r),       S.card = r + 1 ∧       ∀ u ∈ S, ∀ v ∈ S, u ≠ v → coloring s(u, "
+    },
+    {
+      "id": "Erdos203.erdos_203",
+      "file": "203.lean",
+      "lines": 40,
+      "is_main": true,
+      "score": 90,
+      "kind": "exists",
+      "signature": "@[category research open, question, AMS 5] theorem erdos_203 : ∃ m, m.Coprime 6 ∧ ∀ k l, ¬ (2^k * 3^l * m + 1).Prime"
+    },
+    {
+      "id": "Erdos7.erdos_7",
+      "file": "7.lean",
+      "lines": 41,
+      "is_main": true,
+      "score": 90,
+      "kind": "exists",
+      "signature": "@[category research open, question, AMS 11] theorem erdos_7 :     ∃ (C : StrictCoveringSystem ℤ), ∀ i,       ¬ C.moduli i ≤ Ideal.span {2} ∧ C.moduli i ≠ ⊤"
+    },
+    {
+      "id": "Erdos1068.erdos_1068",
+      "file": "1068.lean",
+      "lines": 42,
+      "is_main": true,
+      "score": 90,
+      "kind": "exists",
+      "signature": "@[category research open, question, AMS 5] theorem erdos_1068 :     ∀ (V : Type) (G : SimpleGraph V), G.chromaticCardinal = ℵ_  1 →       ∃ s : Set V, s.Countable ∧ InfinitelyConnected (G.induce s)"
+    },
+    {
+      "id": "Erdos850.erdos_850",
+      "file": "850.lean",
+      "lines": 42,
+      "is_main": true,
+      "score": 90,
+      "kind": "exists",
+      "signature": "@[category research open, question, AMS 11] theorem erdos_850 :     ∃ x y : ℕ, x ≠ y ∧ x.primeFactors = y.primeFactors       ∧ (x + 1).primeFactors = (y + 1).primeFactors       ∧ (x + 2).primeFactors = (y + 2).primeFactors"
+    },
+    {
+      "id": "Erdos273.erdos_273",
+      "file": "273.lean",
+      "lines": 46,
+      "is_main": true,
+      "score": 90,
+      "kind": "exists",
+      "signature": "@[category research open, question, AMS 5 11] theorem erdos_273 : ∃ c : StrictCoveringSystem ℤ, ∀ i, ∃ (p : ℕ), p.Prime ∧ 5 ≤ p ∧     c.moduli i = Ideal.span {↑(p - 1)}"
+    },
+    {
+      "id": "Erdos108.erdos_108",
+      "file": "108.lean",
+      "lines": 49,
+      "is_main": true,
+      "score": 90,
+      "kind": "exists",
+      "signature": "@[category research open, question, AMS 5] theorem erdos_108 :     ∀ r ≥ 4, ∀ k ≥ (2 : ℕ), ∃ (f : ℕ),     ∀ (V : Type u) (G : SimpleGraph V) (_ : Nonempty V)       (hchro : f ≤ SimpleGraph.chromaticNumber G),     ∃ (H : G.Subgraph), (SimpleGraph.girth H.coe ≥ r) ∧     (SimpleGrap"
+    },
+    {
+      "id": "Erdos1176.erdos_1176",
+      "file": "1176.lean",
+      "lines": 49,
+      "is_main": true,
+      "score": 90,
+      "kind": "exists",
+      "signature": "@[category research open, question, AMS 3 5] theorem erdos_1176 :     ∀ {V : Type*} (G : SimpleGraph V), G.chromaticCardinal = aleph 1 →       ∃ (EColor : Type) (_ : mk EColor = aleph 1) (c_edge : G.edgeSet → EColor),         ∀ (VColor : Type) (_ : mk VColor ≤ aleph 0) (c_vert : "
+    },
+    {
+      "id": "Erdos568.erdos_568",
+      "file": "568.lean",
+      "lines": 52,
+      "is_main": true,
+      "score": 90,
+      "kind": "exists",
+      "signature": "@[category research open, question, AMS 5] theorem erdos_568 :     ∀ (V : Type) [Fintype V] (G : SimpleGraph V),       (∃ c₁ > (0 : ℝ), ∀ (n : ℕ) (T : SimpleGraph (Fin n)),         T.IsTree → (SimpleGraph.graphRamsey G T : ℝ) ≤ c₁ * n) →       (∃ c₂ > (0 : ℝ), ∀ (n : ℕ),         "
+    },
+    {
+      "id": "Erdos740.erdos_740",
+      "file": "740.lean",
+      "lines": 52,
+      "is_main": true,
+      "score": 90,
+      "kind": "exists",
+      "signature": "@[category research open, question, AMS 5] theorem erdos_740 :     ∀ (V : Type*) (G : SimpleGraph V),       ℵ₀ ≤ G.chromaticCardinal →         ∀ (r : ℕ),           ∃ (H : G.Subgraph), H.coe.chromaticCardinal = G.chromaticCardinal ∧             NoShortOddCycle H.coe r"
+    },
+    {
+      "id": "Erdos81.erdos_81",
+      "file": "81.lean",
+      "lines": 56,
+      "is_main": true,
+      "score": 90,
+      "kind": "exists",
+      "signature": "@[category research open, question, AMS 5] theorem erdos_81 :     ∃ C : ℝ, ∀ n : ℕ, ∀ G : SimpleGraph (Fin n), G.IsChordal →       ∃ P : Finset (Finset (Fin n)), G.IsCliqueEdgePartition P ∧         (P.card : ℝ) ≤ (n : ℝ) ^ 2 / 6 + C * n"
+    },
+    {
+      "id": "Erdos640.erdos_640",
+      "file": "640.lean",
+      "lines": 59,
+      "is_main": true,
+      "score": 90,
+      "kind": "exists",
+      "signature": "@[category research open, question, AMS 5] theorem erdos_640 :     ∀ k : ℕ, 3 ≤ k → ∃ N : ℕ, ∀ n : ℕ, ∀ G : SimpleGraph (Fin n),       (N : ℕ∞) ≤ G.chromaticNumber → HasHighChromaticOddCycle G k"
+    },
+    {
+      "id": "Erdos1210.erdos_1210",
+      "file": "1210.lean",
+      "lines": 61,
+      "is_main": true,
+      "score": 90,
+      "kind": "exists",
+      "signature": "@[category research open, question, AMS 11] theorem erdos_1210 :     ∃ C : ℝ, ∀ n : ℕ, ∀ A : Finset ℕ,       (∀ a ∈ A, 1 ≤ a ∧ a < n) →       (∀ a ∈ A, ∀ b ∈ A, a ≠ b → a.Coprime b) →       ∑ a ∈ A, (1 / ((n : ℝ) - a)) ≤ (∑ p ∈ (range n).filter Prime, (1 / (p : ℝ))) + C"
+    }
+  ],
+  "top_overall_candidates": [
+    {
+      "id": "Erdos64.erdos_64",
+      "file": "64.lean",
+      "lines": 43,
+      "is_main": true,
+      "score": 100,
+      "kind": "exists",
+      "signature": "@[category research open, question, AMS 5] theorem erdos_64 :     ∀ (V : Type*) (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj],         G.minDegree ≥ 3 → ∃ (k : ℕ) (v : V) (c : G.Walk v v),             k ≥ 2 ∧ c.IsCycle ∧ c.length = 2^k"
+    },
+    {
+      "id": "Erdos583.erdos_583",
+      "file": "583.lean",
+      "lines": 73,
+      "is_main": true,
+      "score": 100,
+      "kind": "exists",
+      "signature": "@[category research open, AMS 5] theorem erdos_583 {V : Type*} [Fintype V] (G : SimpleGraph V) (hG : G.Connected) :     ∃ D : Finset G.Subgraph,       (∀ H ∈ D, IsPathSubgraph H) ∧       IsDecomposition G D ∧       D.card ≤ ⌈(Fintype.card V : ℚ) / 2⌉₊"
+    },
+    {
+      "id": "Erdos617.erdos_617",
+      "file": "617.lean",
+      "lines": 83,
+      "is_main": true,
+      "score": 100,
+      "kind": "exists",
+      "signature": "@[category research open, AMS 5] theorem erdos_617 (r : ℕ) (hr : r ≥ 3) {V : Type} [Fintype V] [DecidableEq V]     (hV : Fintype.card V = r^2 + 1) (coloring : Sym2 V → Fin r) :     ∃ (S : Finset V) (k : Fin r),       S.card = r + 1 ∧       ∀ u ∈ S, ∀ v ∈ S, u ≠ v → coloring s(u, "
+    },
+    {
+      "id": "Erdos203.erdos_203",
+      "file": "203.lean",
+      "lines": 40,
+      "is_main": true,
+      "score": 90,
+      "kind": "exists",
+      "signature": "@[category research open, question, AMS 5] theorem erdos_203 : ∃ m, m.Coprime 6 ∧ ∀ k l, ¬ (2^k * 3^l * m + 1).Prime"
+    },
+    {
+      "id": "Erdos7.erdos_7",
+      "file": "7.lean",
+      "lines": 41,
+      "is_main": true,
+      "score": 90,
+      "kind": "exists",
+      "signature": "@[category research open, question, AMS 11] theorem erdos_7 :     ∃ (C : StrictCoveringSystem ℤ), ∀ i,       ¬ C.moduli i ≤ Ideal.span {2} ∧ C.moduli i ≠ ⊤"
+    },
+    {
+      "id": "Erdos1068.erdos_1068",
+      "file": "1068.lean",
+      "lines": 42,
+      "is_main": true,
+      "score": 90,
+      "kind": "exists",
+      "signature": "@[category research open, question, AMS 5] theorem erdos_1068 :     ∀ (V : Type) (G : SimpleGraph V), G.chromaticCardinal = ℵ_  1 →       ∃ s : Set V, s.Countable ∧ InfinitelyConnected (G.induce s)"
+    },
+    {
+      "id": "Erdos850.erdos_850",
+      "file": "850.lean",
+      "lines": 42,
+      "is_main": true,
+      "score": 90,
+      "kind": "exists",
+      "signature": "@[category research open, question, AMS 11] theorem erdos_850 :     ∃ x y : ℕ, x ≠ y ∧ x.primeFactors = y.primeFactors       ∧ (x + 1).primeFactors = (y + 1).primeFactors       ∧ (x + 2).primeFactors = (y + 2).primeFactors"
+    },
+    {
+      "id": "Erdos273.erdos_273",
+      "file": "273.lean",
+      "lines": 46,
+      "is_main": true,
+      "score": 90,
+      "kind": "exists",
+      "signature": "@[category research open, question, AMS 5 11] theorem erdos_273 : ∃ c : StrictCoveringSystem ℤ, ∀ i, ∃ (p : ℕ), p.Prime ∧ 5 ≤ p ∧     c.moduli i = Ideal.span {↑(p - 1)}"
+    },
+    {
+      "id": "Erdos108.erdos_108",
+      "file": "108.lean",
+      "lines": 49,
+      "is_main": true,
+      "score": 90,
+      "kind": "exists",
+      "signature": "@[category research open, question, AMS 5] theorem erdos_108 :     ∀ r ≥ 4, ∀ k ≥ (2 : ℕ), ∃ (f : ℕ),     ∀ (V : Type u) (G : SimpleGraph V) (_ : Nonempty V)       (hchro : f ≤ SimpleGraph.chromaticNumber G),     ∃ (H : G.Subgraph), (SimpleGraph.girth H.coe ≥ r) ∧     (SimpleGrap"
+    },
+    {
+      "id": "Erdos1176.erdos_1176",
+      "file": "1176.lean",
+      "lines": 49,
+      "is_main": true,
+      "score": 90,
+      "kind": "exists",
+      "signature": "@[category research open, question, AMS 3 5] theorem erdos_1176 :     ∀ {V : Type*} (G : SimpleGraph V), G.chromaticCardinal = aleph 1 →       ∃ (EColor : Type) (_ : mk EColor = aleph 1) (c_edge : G.edgeSet → EColor),         ∀ (VColor : Type) (_ : mk VColor ≤ aleph 0) (c_vert : "
+    },
+    {
+      "id": "Erdos568.erdos_568",
+      "file": "568.lean",
+      "lines": 52,
+      "is_main": true,
+      "score": 90,
+      "kind": "exists",
+      "signature": "@[category research open, question, AMS 5] theorem erdos_568 :     ∀ (V : Type) [Fintype V] (G : SimpleGraph V),       (∃ c₁ > (0 : ℝ), ∀ (n : ℕ) (T : SimpleGraph (Fin n)),         T.IsTree → (SimpleGraph.graphRamsey G T : ℝ) ≤ c₁ * n) →       (∃ c₂ > (0 : ℝ), ∀ (n : ℕ),         "
+    },
+    {
+      "id": "Erdos740.erdos_740",
+      "file": "740.lean",
+      "lines": 52,
+      "is_main": true,
+      "score": 90,
+      "kind": "exists",
+      "signature": "@[category research open, question, AMS 5] theorem erdos_740 :     ∀ (V : Type*) (G : SimpleGraph V),       ℵ₀ ≤ G.chromaticCardinal →         ∀ (r : ℕ),           ∃ (H : G.Subgraph), H.coe.chromaticCardinal = G.chromaticCardinal ∧             NoShortOddCycle H.coe r"
+    },
+    {
+      "id": "Erdos81.erdos_81",
+      "file": "81.lean",
+      "lines": 56,
+      "is_main": true,
+      "score": 90,
+      "kind": "exists",
+      "signature": "@[category research open, question, AMS 5] theorem erdos_81 :     ∃ C : ℝ, ∀ n : ℕ, ∀ G : SimpleGraph (Fin n), G.IsChordal →       ∃ P : Finset (Finset (Fin n)), G.IsCliqueEdgePartition P ∧         (P.card : ℝ) ≤ (n : ℝ) ^ 2 / 6 + C * n"
+    },
+    {
+      "id": "Erdos640.erdos_640",
+      "file": "640.lean",
+      "lines": 59,
+      "is_main": true,
+      "score": 90,
+      "kind": "exists",
+      "signature": "@[category research open, question, AMS 5] theorem erdos_640 :     ∀ k : ℕ, 3 ≤ k → ∃ N : ℕ, ∀ n : ℕ, ∀ G : SimpleGraph (Fin n),       (N : ℕ∞) ≤ G.chromaticNumber → HasHighChromaticOddCycle G k"
+    },
+    {
+      "id": "Erdos1210.erdos_1210",
+      "file": "1210.lean",
+      "lines": 61,
+      "is_main": true,
+      "score": 90,
+      "kind": "exists",
+      "signature": "@[category research open, question, AMS 11] theorem erdos_1210 :     ∃ C : ℝ, ∀ n : ℕ, ∀ A : Finset ℕ,       (∀ a ∈ A, 1 ≤ a ∧ a < n) →       (∀ a ∈ A, ∀ b ∈ A, a ≠ b → a.Coprime b) →       ∑ a ∈ A, (1 / ((n : ℝ) - a)) ≤ (∑ p ∈ (range n).filter Prime, (1 / (p : ℝ))) + C"
+    }
+  ],
+  "probes": {
+    "erdos_273": {
+      "problem": "Erdos273.erdos_273",
+      "covering_capacity": [
+        {
+          "L": 27720,
+          "valid_moduli_count": 34,
+          "reciprocal_sum": 0.9626
+        },
+        {
+          "L": 360360,
+          "valid_moduli_count": 64,
+          "reciprocal_sum": 1.0237
+        },
+        {
+          "L": 720720,
+          "valid_moduli_count": 79,
+          "reciprocal_sum": 1.1057
+        }
+      ],
+      "witness_found": null
+    },
+    "erdos_617": {
+      "problem": "Erdos617.erdos_617",
+      "r_min_open": 5,
+      "vertices": 26,
+      "cayley_trials": 60,
+      "sampled_K6_per_trial": 2000,
+      "best_missing_color_K6_in_sample": 221,
+      "counterexample_found": false
+    },
+    "erdos_931": {
+      "problem": "Erdos931.erdos_931.variants.exists_prime",
+      "search_bound_N": 300000,
+      "k2_in": [
+        3,
+        4
+      ],
+      "prime_gap_counterexamples": []
+    }
+  },
+  "elapsed_seconds": 24.58
+}

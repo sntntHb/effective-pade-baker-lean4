@@ -1,0 +1,101 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization suite, please cite it using the metadata below."
+title: "Effective 2-Variable Padé–Baker Lower Bounds and Non-Coprime / Asymmetric-Valuation Bennett–Pillai Infinite Families in Lean 4"
+version: 1.0.0
+date-released: 2026-12-03
+# doi: 10.5281/zenodo.XXXXXXX  # Replace with the minted Zenodo DOI after the first GitHub Release
+license: Apache-2.0
+repository-code: "https://github.com/sntntHb/effective-pade-baker-lean4"
+url: "https://github.com/sntntHb/effective-pade-baker-lean4"
+authors:
+  - name: "sntntHb"
+abstract: >-
+  Purely algebraic Lean 4.33.1 formalization suite (9 modules, 10,986 lines, 1,391 declarations,
+  0 sorry, 0 warnings, standard axioms [propext, Classical.choice, Quot.sound] only, zero complex
+  analysis, zero MeasureTheory, zero native_decide) building a reusable 2-variable effective (n, n)-Padé
+  irrationality and Thue-Baker lower-bound library (EffectivePadeBaker2Var.lean) and applying it,
+  together with p-adic ultrametric valuation locking, 2-adic/odd-prime Lifting-the-Exponent, universal
+  cone-interior slope/cofactor/finite-d cutoff locks (BennettPillaiConeFactorLock.lean,
+  BennettPillaiConeComplete.lean), Runge's method (ErdosConsecutiveProductsRunge.lean), and counting /
+  pigeonhole barriers (ErdosStructuralBarriers.lean), to prove unconditional uniqueness and complete
+  classifications on infinite coprime, symmetric non-coprime, single-prime asymmetric/reverse-slope,
+  multi-prime linearly independent valuation, and cone-interior Bennett-Pillai families a^x - b^y = c
+  beyond bounded sweeps (including complete all-c >= 1 classification of all 6 exact 2-solution pairs
+  in [2, 300]^2 and zero-float verification of 15,670/15,670 cone pairs with 0 unclassified), as well
+  as fixed-block Runge exclusions for Erdős #686 (k in {2, 4, 6, 8}) and Erdős #388 ((6,4), (8,4)),
+  and unconditional structural barriers for Erdős #273 (p >= 71 required) and Erdős #617. While at
+  most 2 solutions is proved (Bennett 2001; Scott-Styer 2015), Pillai's conjecture, general Bennett
+  Conjecture 1.2 (at most 1 solution outside 11 known exceptional triples), and general Erdős #686/#388/#617/#273
+  remain open in full generality even as of Miyazaki-Pink (2025, arXiv:2403.20037).
+keywords:
+  - lean4
+  - formal-verification
+  - pade-approximants
+  - diophantine-equations
+  - pillai-equation
+  - bennett-conjecture
+  - runge-method
+  - erdos-problems
+references:
+  - type: article
+    title: "On some exponential equations of S. S. Pillai"
+    authors:
+      - family-names: Bennett
+        given-names: Michael A.
+    journal: "Canadian Journal of Mathematics"
+    volume: "53"
+    issue: "5"
+    start: 897
+    end: 922
+    year: 2001
+    doi: "10.4153/CJM-2001-016-2"
+  - type: article
+    title: "On the generalized Pillai equation ± r a^x ± s b^y = c"
+    authors:
+      - family-names: Scott
+        given-names: Reese
+      - family-names: Styer
+        given-names: Robert
+    journal: "Journal de Théorie des Nombres de Bordeaux"
+    volume: "25"
+    issue: "1"
+    start: 211
+    end: 235
+    year: 2013
+  - type: article
+    title: "Number of solutions to a^x + b^y = c^z"
+    authors:
+      - family-names: Scott
+        given-names: Reese
+      - family-names: Styer
+        given-names: Robert
+    journal: "Publicationes Mathematicae Debrecen"
+    volume: "88"
+    issue: "1-2"
+    start: 131
+    end: 138
+    year: 2016
+  - type: article
+    title: "Number of solutions to a^x + b^y = c^z and a^x - b^y = c"
+    authors:
+      - family-names: Scott
+        given-names: Reese
+      - family-names: Styer
+        given-names: Robert
+    journal: "Journal of Number Theory"
+    volume: "149"
+    year: 2015
+  - type: article
+    title: "Number of solutions to a special type of unit equations in two unknowns, III"
+    authors:
+      - family-names: Miyazaki
+        given-names: Takafumi
+      - family-names: Pink
+        given-names: István
+    journal: "Mathematical Proceedings of the Cambridge Philosophical Society"
+    volume: "179"
+    issue: "3"
+    start: 737
+    end: 784
+    year: 2025
+    url: "https://arxiv.org/abs/2403.20037"

@@ -1,0 +1,42 @@
+{
+  "title": "Effective 2-Variable Padé–Baker Lower Bounds and Non-Coprime / Asymmetric-Valuation Bennett–Pillai Infinite Families in Lean 4",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "sntntHb",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "description": "Unconditional, purely algebraic Lean 4.33.1 formalization suite (9 modules, 10,986 lines, 1,391 declarations, 0 sorry, 0 warnings, standard axioms [propext, Classical.choice, Quot.sound] only, zero complex analysis, zero MeasureTheory, zero native_decide). Components: (1) EffectivePadeBaker2Var.lean (2,225 lines): general (n, n)-Padé approximants, 1D Mean Value Theorem remainder bounds, algebraic Wronskian non-vanishing, elementary denominator clearing, and effective irrationality / Thue-Baker lower bounds; (2) BennettPillaiInfiniteFamily.lean (826 lines): general composite-base coprime family (t^k+1)^x - (t^k)^y = c without linear forms in logarithms inside the open Conjecture 1.2 regime; (3) BennettPillaiNonCoprimeFamily.lean (1,426 lines): two symmetric-valuation gcd(a,b) > 1 infinite families (gcd = 3^v with unbounded c >= 1, and gcd = s^k >= 8) beyond bounded sweeps; (4) BennettPillaiAsymmetricGcd.lean (1,835 lines): two strictly asymmetric-valuation (v_p(a) != v_p(b)) non-coprime infinite families overcoming the resonance ray v_p(a)x = v_p(b)y via odd-prime LTE, ray monotonicity, and Padé bounds; (5) BennettPillaiMultiPrimeGcd.lean (538 lines): general multi-prime linearly independent valuation (v_p(a)*v_q(b) != v_p(b)*v_q(a)) uniqueness for all nonzero integers c != 0, single-prime reverse-slope uniqueness (a^v_p(b) <= b^v_p(a)), and exact reduction to the proportional positive-slope non-coprime cone; (6) BennettPillaiConeFactorLock.lean (1,087 lines): cone-interior ray algebraic factor lock (a^w' - b^u' | c), strict slope valuation lock, cofactor-b LTE uniqueness (unbounded c >= 1), and cofactor-a exponential lock eliminating 204 exact infinite families; (7) BennettPillaiConeComplete.lean (1,875 lines): universal strict slope lock (15,670/15,670 cone pairs in [2,300]^2), universal cofactor-a prime existence, 2-adic/odd-prime LTE upper bounds, universal finite-d cutoff (max D_bound = 17 in exact integer verification with 0 unclassified), complete classifications of all 6 exact 2-solution pairs ((6,2), (6,3), (6,9), (6,81), (15,6), (280,5)) for all c >= 1, and representative residual-stratum uniqueness theorems; (8) ErdosConsecutiveProductsRunge.lean (738 lines): unconditional fixed-block Runge/monotonicity impossibility theorems for open Erdős #686 (k in {2,4,6,8}) and #388 (equal length, (6,4) with sharp overlap witness, and (8,4)); (9) ErdosStructuralBarriers.lean (436 lines): unconditional Lean 4 structural barriers for Erdős #273 (p >= 71 required) and Erdős #617 (K_5, K_9, Z_10 circulant impossibility). Note: While at most 2 solutions is proved (Bennett 2001; Scott-Styer 2015), Pillai's conjecture, general Bennett Conjecture 1.2 (at most 1 solution, even as of Miyazaki-Pink 2025 arXiv:2403.20037), and general Erdős #686/#388/#617/#273 remain open in full generality.",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "Diophantine equations",
+    "Pillai equation",
+    "Bennett conjecture",
+    "Padé approximants",
+    "effective irrationality measure",
+    "Lifting the Exponent",
+    "Runge method",
+    "Erdős problems"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/sntntHb/effective-pade-baker-lean4",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.4153/CJM-2001-016-2",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2403.20037",
+      "relation": "cites",
+      "scheme": "url"
+    }
+  ]
+}
